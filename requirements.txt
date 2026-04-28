@@ -28,7 +28,7 @@ uvicorn>=0.23.0
 pydantic>=2.0.0
 
 # Authentication & Authorization
-python-multipart>=0.0.6
+python-multipart>=0.0.20
 passlib[bcrypt]>=1.7.4
 
 # Audit Logging
