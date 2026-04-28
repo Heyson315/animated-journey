@@ -18,7 +18,7 @@ python-docx>=0.8.11
 PyPDF2>=3.0.0
 
 # Security & Encryption
-cryptography>=42.0.4
+cryptography>=47.0.0
 pycryptodome>=3.18.0
 python-jose[cryptography]>=3.3.0
 
